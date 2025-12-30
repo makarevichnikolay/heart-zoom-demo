@@ -1,0 +1,26 @@
+{
+  "name": "heart-canvas-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive heart canvas prototype with PixiJS",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "generate": "nuxt generate",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "nuxt": "^3.14.0",
+    "vue": "^3.5.0",
+    "pixi.js": "^8.5.0",
+    "pinia": "^2.2.0"
+  },
+  "devDependencies": {
+    "@nuxt/devtools": "^1.6.0",
+    "@nuxtjs/tailwindcss": "^6.12.0",
+    "@pinia/nuxt": "^0.7.0",
+    "typescript": "^5.6.0"
+  }
+}
